@@ -1,5 +1,21 @@
 # Harsh — Personal Portfolio
 
+<!-- project-brief:start -->
+
+> **Problem I faced** — My projects needed one place where someone could quickly see what I built.
+
+**How I figured it out** — I grouped work, skills, and contact details into a single portfolio.
+
+**What I built** — An earlier version of my personal portfolio.
+
+**Workflow** — Open the page → browse project examples and skills → find contact details.
+
+**Tech used** — HTML, CSS, JavaScript
+
+[Current portfolio](https://harshwebfolio.vercel.app)
+
+<!-- project-brief:end -->
+
 A responsive personal portfolio built to showcase my web development, Python, and data-analysis journey.
 
 ## Featured projects
